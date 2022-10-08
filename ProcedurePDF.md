@@ -152,7 +152,7 @@ ProcedurePDF._formatSectionText(
 * **page_heading : `str`**
 *The heading that's on the current page of the PDF file.*
 
-Removes any occurrences of the page heading within the text and removes newline characters as deemed appropriate. For more information, look at the documentation for the function `ProcedurePDF._removePageHeadingInText()` and `General.removeNewLine()`.
+Removes any occurrences of the page heading within the text and removes newline characters as deemed appropriate. For more information, look at the documentation for the function `ProcedurePDF._removePageHeadingInText()` and `ProcedurePDF.removeNewLine()`.
 
 ### 🔹 ._getPageHeading()
 ```py
@@ -265,7 +265,7 @@ eod_regex = r"End\sof\sDocument"
 
 ### 🔹 ._splitPageContentByBlackstone()
 ```py
-ProcedurePDF._splitPageContenttByBlackstone(
+ProcedurePDF._splitPageContentByBlackstone(
      page : str
 
 ) -> List[str]
