@@ -1,3 +1,12 @@
-Work In Progress (WIP)
+# bcpscraper Code Documentation
 
-Check back soon!
+This wiki page contains the code documentation for all functions used within the bcpscraper package. Within these wiki pages:
+
+* 🔸 are **properties** of the class
+* 🔹 are **functions** of the class
+* All functions that start with an underscore (_) are private and only used within the class itself.
+
+### Quick Links to class objects
+* [ProcedurePDF]()
+* [Topic]()
+* [DocxWriter]()
