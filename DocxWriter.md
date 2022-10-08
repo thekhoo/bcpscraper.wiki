@@ -1,7 +1,7 @@
 ## `class` DocxWriter(data)
 
 * **data : dict**
-*The JSON data found in `topics.json`.*
+*The JSON data found in the JSON File.*
 
 This class handles:
 * Creation of `ProcedurePDF` Objects
