@@ -104,7 +104,7 @@ DocxWriter._writeTopicData(
 ```
 
 * **topic : Topic**
-*The Topic object created from `topics.json`.*
+*The Topic object created from the JSON file.*
 
 Writes the data of the topic to the document.
 
