@@ -7,6 +7,6 @@ This wiki page contains the code documentation for all functions used within the
 * All functions that start with an underscore (_) are private and only used within the class itself.
 
 ### Quick Links to class objects
-* [ProcedurePDF]()
-* [Topic]()
-* [DocxWriter]()
+* [ProcedurePDF](https://github.com/thekhoo/bcpscraper/wiki/ProcedurePDF)
+* [Topic](https://github.com/thekhoo/bcpscraper/wiki/Topic)
+* [DocxWriter](https://github.com/thekhoo/bcpscraper/wiki/DocxWriter)
