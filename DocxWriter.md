@@ -20,7 +20,7 @@ The document object from the `docx` module that will handle writing the document
 DocxWriter.doc_title -> str
 ```
 
-The title that the document will be saved as. Reference from the `topics.json` file using the key `doc_title`.
+The title that the document will be saved as. Reference from the JSON file using the key `doc_title`.
 
 ### 🔸 .doc_data
 ```py
@@ -62,10 +62,16 @@ List of ProcedurePDF objects that are required for the document.
 
 ### 🔹 .createDocument()
 ```py
-DocxWriter.createDocument() -> int
+DocxWriter.createDocument(
+     folder : str
+
+) -> int
 ```
 
-Creates the word file document (.docx) and saves it in the `output` folder. Returns an integer that signifies the return code on whether the code ran successfully or if any errors are present.
+* **folder : str**
+*The folder where the word document will be saved.*
+
+Creates the word file document (.docx) and saves it in the specified folder. Returns an integer that signifies the return code on whether the code ran successfully or if any errors are present.
 
 ### 🔹 ._getJSONData()
 ```py
